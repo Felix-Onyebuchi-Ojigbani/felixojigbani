@@ -96,6 +96,37 @@ I am building and maintaining **FOOS Global Marketplace**, a web-based marketpla
 
 **Project repository:** [FOOS Global Marketplace](https://github.com/Root1477/foos-global-marketplace)
 
+---
+
+## Hands-on Linux System Administration
+
+Practical administration experience using Red Hat Enterprise Linux 8.10.
+
+### Projects and Practical Skills
+
+- RHEL 8.10 server administration.
+- Apache HTTP Server configuration and management.
+- PHP 8.2 and PHP-FPM service management.
+- SQLite database administration.
+- SELinux security contexts and file permissions.
+- SSH access and authentication.
+- PHPMailer email configuration and troubleshooting.
+- Git version control and GitHub deployment.
+- Linux service management and troubleshooting.
+- Web application hosting and maintenance.
+
+### Linux Administration Commands
+
+- `systemctl status httpd`
+- `systemctl status php-fpm`
+- `getenforce`
+- `ls -Z /var/www/foos/public`
+- `git status`
+
+These projects demonstrate practical experience in Linux administration, server management, web hosting, security and application deployment.
+
+---
+
 ## Professional Development Goals
 
 - Advance my Red Hat Linux administration skills.
