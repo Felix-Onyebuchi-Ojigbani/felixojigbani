@@ -1,31 +1,51 @@
-![Felix Onyebuchi Ojigbani - Linux / Red Hat System Administrator](./assets/github-banner.png)
 
-# Felix Onyebuchi Ojigbani
+<div align="center">
 
-### Aspiring Linux / Red Hat System Administrator
+# FELIX ONYEBUCHI OJIGBANI
 
-I am developing practical experience in Linux system administration, server management, virtualisation and web application hosting.
+### Linux | Red Hat System Administration | Infrastructure
+
+**Aspiring Linux / Red Hat System Administrator**
+
+Building practical experience in Linux system administration, server management, virtualisation and web application hosting.
+
+![Linux](https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Red Hat](https://img.shields.io/badge/Red%20Hat-RHEL%208.10-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-Web%20Server-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+</div>
+
+---
 
 ## FOOS Global Marketplace
 
-![FOOS Global Marketplace homepage](screenshots/foos-homepage.png)
+<div align="center">
+
+**A practical Linux server-hosted marketplace project**
+
+<img src="screenshots/foos-homepage.png" alt="FOOS Global Marketplace homepage" width="900">
+
+</div>
 
 ## Technical Skills
 
-- Red Hat Enterprise Linux (RHEL 8.10)
-- Linux User and Process Management
-- Package Management
-- VMware ESXi
-- VMware Workstation
-- Apache Web Server
-- PHP and SQLite
-- SSH Key-Based Authentication
-- Server Troubleshooting
-- VI/Vim Text Editor
+| Area | Technologies and Skills |
+|---|---|
+| Operating Systems | Red Hat Enterprise Linux 8.10, Linux |
+| Virtualisation | VMware ESXi, VMware Workstation |
+| Web Hosting | Apache HTTP Server 2.4 |
+| Programming | PHP 8.2 |
+| Database | SQLite |
+| Security | SSH key authentication, access control, Linux hardening |
+| Administration | Users, processes, packages, storage and LVM |
+| Tools | PuTTY, WinSCP, Vim, Git |
 
 ## Linux & Red Hat Training
 
-I have completed practical learning and exercises covering:
+Practical learning and exercises covering:
 
 1. Introduction to Linux – Part 1
 2. Introduction to Linux – Part 2
@@ -54,6 +74,7 @@ I have completed practical learning and exercises covering:
 I am building and maintaining **FOOS Global Marketplace**, a web-based marketplace hosted on a Red Hat Enterprise Linux server.
 
 **Infrastructure and technologies:**
+
 - Red Hat Enterprise Linux 8.10
 - Apache HTTP Server 2.4
 - PHP 8.2
@@ -62,6 +83,7 @@ I am building and maintaining **FOOS Global Marketplace**, a web-based marketpla
 - PHPMailer
 
 **Practical implementation:**
+
 - Linux server configuration and administration
 - Apache web server deployment
 - PHP application hosting
@@ -88,4 +110,8 @@ Building practical Linux administration experience, improving server security an
 
 ---
 
-Thank you for visiting my GitHub profile!
+<div align="center">
+
+**Thank you for visiting my GitHub portfolio!**
+
+</div>
