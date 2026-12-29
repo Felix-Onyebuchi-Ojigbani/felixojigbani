@@ -204,6 +204,7 @@ systemctl is-active httpd php-fpm
 firewall-cmd --list-all
 ss -tulnp
 curl -I http://localhost
+```
 ---
 
 ## RHEL 8.10 – Practical System Administration Evidence
@@ -222,5 +223,39 @@ These screenshots demonstrate hands-on Linux system administration on Red Hat En
 ### 4. Firewall Configuration
 ![Firewall Status](screenshots/linux-admin/04-firewall-status.png.jpeg)
 
+
 ### 5. FOOS Website HTTP Verification
-![HTTP Check](screenshots/linux-admin/05-foos-http-check.png.jpeg)```
+
+ ![HTTP Check](screenshots/linux-admin/05-foos-http-check.png.jpeg)
+---
+
+## Linux System Administration – Practical Evidence
+
+Screenshots demonstrating practical administration tasks completed on Red Hat Enterprise Linux 8.10.
+
+### 01. RHEL Server and Kernel
+![RHEL Server](screenshots/linux-admin/01-rhel-server-kernel.png.jpeg)
+
+### 02. RPM Package Verification
+![RPM Verification](screenshots/linux-admin/02-rpm-verification.png.jpeg)
+
+### 03. Linux Services Management
+![Services](screenshots/linux-admin/03-services-status.png.jpeg)
+
+### 04. Firewall Administration
+![Firewall](screenshots/linux-admin/04-firewall-status.png.jpeg)
+
+### 05. FOOS Apache HTTP Server
+![FOOS HTTP](screenshots/linux-admin/05-foos-http-check.png.jpeg)
+
+### 06. User and Group Management
+![Users and Groups](screenshots/linux-admin/06-user-group-management.png.jpeg)
+
+### 07. Linux File Permissions
+![Permissions](screenshots/linux-admin/07-linux-file-permissions.png.jpeg)
+
+### 08. SELinux Administration
+![SELinux](screenshots/linux-admin/08-selinux-administration.png.jpeg)
+
+### 09. LVM Storage Management
+![LVM](screenshots/linux-admin/09-lvm-storage-management.png.jpeg)
