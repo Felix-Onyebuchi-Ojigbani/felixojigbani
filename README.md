@@ -6,6 +6,10 @@
 
 I am developing practical experience in Linux system administration, server management, virtualisation and web application hosting.
 
+## FOOS Global Marketplace
+
+![FOOS Global Marketplace homepage](screenshots/foos-homepage.png)
+
 ## Technical Skills
 
 - Red Hat Enterprise Linux (RHEL 8.10)
