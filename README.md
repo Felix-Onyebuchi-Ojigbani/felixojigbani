@@ -146,3 +146,62 @@ Building practical Linux administration experience, improving server security an
 **Thank you for visiting my GitHub portfolio!**
 
 </div>
+---
+
+## Advanced RHEL 8.10 – Hands-on System Administration
+
+### 1. RPM and DNF Package Management
+
+- Inspected Apache package information using `rpm -qi`.
+- Examined package dependencies using `rpm -qR`.
+- Listed installed package files using `rpm -ql`.
+- Verified Apache package integrity using `rpm -V httpd`.
+- Checked package consistency using `dnf check`.
+- Checked available updates using `dnf check-update`.
+
+### 2. Linux Kernel Security Updates
+
+- Identified installed and running kernel versions.
+- Inspected the default boot kernel using `grubby`.
+- Applied a kernel security update.
+- Rebooted the RHEL server.
+- Verified the running kernel using `uname -r`.
+
+### 3. Service Management and Recovery
+
+- Investigated Apache service status after reboot.
+- Started Apache using `systemctl start httpd`.
+- Enabled automatic startup using `systemctl enable httpd`.
+- Verified Apache and PHP-FPM were active and enabled.
+
+### 4. Firewall and Network Administration
+
+- Inspected firewalld configuration using `firewall-cmd`.
+- Reviewed permitted services and network ports.
+- Inspected listening ports using `ss -tulnp`.
+- Confirmed Apache was listening on HTTP port 80.
+
+### 5. Apache Troubleshooting
+
+- Inspected Apache error logs.
+- Tested the local web server using `curl -I http://localhost`.
+- Received HTTP 200 OK.
+- Verified the FOOS homepage through a web browser.
+
+### Practical Commands
+
+```bash
+rpm -qi httpd
+rpm -qR httpd
+rpm -ql httpd
+rpm -V httpd
+dnf check
+dnf check-update
+uname -r
+grubby --default-kernel
+systemctl enable httpd
+systemctl is-active httpd php-fpm
+firewall-cmd --list-all
+ss -tulnp
+curl -I http://localhost
+```
