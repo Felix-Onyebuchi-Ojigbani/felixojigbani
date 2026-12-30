@@ -96,7 +96,7 @@ I am building and maintaining **FOOS Global Marketplace**, a web-based marketpla
 - Email configuration and troubleshooting
 - Application security and maintenance
 
-**Project repository:** [FOOS Global Marketplace](https://github.com/Root1477/foos-global-marketplace)
+**Project repository:** [FOOS Global Marketplace](https://github.com/Felix-Onyebuchi-Ojigbani/foos-global-marketplace)
 
 ---
 
