@@ -52,6 +52,7 @@ Building practical experience in Linux system administration, server management,
 - **Platform:** Coursera
 - **Completion date:** 6 September 2025
 - **Type:** Online course
+- **Certificate:** [View Google Technical Support Fundamentals Certificate](certificates/google-technical-support-fundamentals.pdf)
 
 ## Linux & Red Hat Training
 
