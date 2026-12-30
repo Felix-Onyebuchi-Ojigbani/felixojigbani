@@ -45,6 +45,14 @@ Building practical experience in Linux system administration, server management,
 | Administration | Users, processes, packages, storage and LVM |
 | Tools | PuTTY, WinSCP, Vim, Git |
 
+## Professional Certification
+
+### Google Technical Support Fundamentals
+- **Provider:** Google
+- **Platform:** Coursera
+- **Completion date:** 6 September 2025
+- **Type:** Online course
+
 ## Linux & Red Hat Training
 
 Practical learning and exercises covering:
