@@ -218,28 +218,6 @@ curl -I http://localhost
 ```
 ---
 
-## RHEL 8.10 – Practical System Administration Evidence
-
-These screenshots demonstrate hands-on Linux system administration on Red Hat Enterprise Linux 8.10.
-
-### 1. RHEL Server and Kernel
-![RHEL Server](screenshots/linux-admin/01-rhel-server-kernel.png.jpeg)
-
-### 2. RPM Package Verification
-![RPM Verification](screenshots/linux-admin/02-rpm-verification.png.jpeg)
-
-### 3. Apache and PHP-FPM Services
-![Service Status](screenshots/linux-admin/03-services-status.png.jpeg)
-
-### 4. Firewall Configuration
-![Firewall Status](screenshots/linux-admin/04-firewall-status.png.jpeg)
-
-
-### 5. FOOS Website HTTP Verification
-
- ![HTTP Check](screenshots/linux-admin/05-foos-http-check.png.jpeg)
----
-
 ## Linux System Administration – Practical Evidence
 
 Screenshots demonstrating practical administration tasks completed on Red Hat Enterprise Linux 8.10.
